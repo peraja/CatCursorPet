@@ -1,19 +1,17 @@
 =====================================================
-  CAT CURSOR PET (ID / EN) — RUST NATIVE WINDOWS x64
+  CAT CURSOR PET (ID / EN) — WINDOWS x64
 =====================================================
 
 [BAHASA INDONESIA]
 1. Ekstrak folder ini ke lokasi mana saja (pastikan WebView2Loader.dll tetap satu folder).
-2. Jalankan:
-   - CatCursorPet.exe    -> Default Bahasa Indonesia (+ tombol ID/EN di panel)
-   - CatCursorPet-EN.exe -> Default English (+ tombol EN/ID di panel)
-3. Klik ikon kucing di system tray (pojok kanan bawah) untuk membuka Panel Kontrol Cepat & memilih 12 kucing 3D.
-4. Pintasan keyboard global: Ctrl + 1..9.
+2. Klik dua kali CatCursorPet.exe untuk langsung menjalankan.
+3. Klik ikon kucing di system tray (pojok kanan bawah) untuk membuka Panel Kontrol Cepat.
+4. Gunakan tombol ID / EN di pojok kanan atas panel untuk mengganti bahasa aplikasi (Panel, Tray, & Notifikasi).
+5. Pintasan keyboard global: Ctrl + 1..9.
 
 [ENGLISH]
 1. Extract this folder anywhere (keep WebView2Loader.dll in the same folder).
-2. Run:
-   - CatCursorPet-EN.exe -> Default English (+ live EN/ID switcher in panel)
-   - CatCursorPet.exe    -> Default Indonesian (+ live ID/EN switcher in panel)
-3. Click the cat icon in the system tray (bottom-right) to open Quick Controls and pick from 12 3D/classic cats.
-4. Global hotkeys: Ctrl + 1..9.
+2. Double-click CatCursorPet.exe to launch.
+3. Click the cat icon in the system tray (bottom-right) to open Quick Controls.
+4. Click ID / EN at the top-right of the panel to switch language anytime (Panel, Tray, & Toasts).
+5. Global hotkeys: Ctrl + 1..9.
