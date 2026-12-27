@@ -31,7 +31,7 @@ Unduh rilis terbaru melalui halaman **[Releases](https://github.com/peraja/CatCu
 | Platform | Paket / Package | Status | Cara Jalankan / Quick Start |
 | :--- | :--- | :---: | :--- |
 | **Windows 10 / 11 (x64)** | [`CatCursorPet-Windows-x64.zip`](https://github.com/peraja/CatCursorPet/releases/latest) | ✅ Tersedia | Ekstrak lalu klik dua kali **`CatCursorPet.exe`** (pastikan `WebView2Loader.dll` tetap satu folder) |
-| **macOS Apple Silicon (M1–M4)** | `CatCursorPet-macOS.dmg` | 🚧 Segera Hadir / Coming Soon | Buka `.dmg` → seret **`CatCursorPet.app`** ke folder **Applications** |
+| **macOS Apple Silicon (M1–M4)** | [`CatCursorPet-macOS-M4.dmg`](https://github.com/peraja/CatCursorPet/releases/latest) | ✅ Tersedia | Buka `.dmg` → seret **`CatCursorPet.app`** ke folder **Applications** |
 
 > 💡 **Catatan untuk macOS (M1–M4):**
 > - **Bahasa Indonesia:** Saat pertama kali dibuka, klik kanan `CatCursorPet.app` → **Open** (atau *System Settings → Privacy & Security → Open Anyway*), lalu aktifkan izin **Accessibility** (*System Settings → Privacy & Security → Accessibility → CatCursorPet*) agar klik global, scroll trackpad, dan pintasan `Ctrl + 1..9` berfungsi penuh.
