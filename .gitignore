@@ -1,0 +1,4 @@
+backup_vi/
+data/
+*.bak
+*.log
