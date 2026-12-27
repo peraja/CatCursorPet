@@ -40,6 +40,7 @@ Cukup **1 file `CatCursorPet.exe`** untuk semua bahasa!
 - **Ringan & Responsif (Rust Native + WebView2)**: Tanpa perlu install runtime tambahan di Windows 10/11.
 - **Mode Aktivitas**: *Ikuti kursor / Follow*, *Jalan-jalan / Roam*, dan *Tidur Zzz / Sleep Zzz*.
 - **Interaktif**: Bola benang 3D yang bisa ditarik, suara kucing, reaksi klik & scroll, dukungan multi-monitor, serta dukungan model `.vrm`.
+- **Update Langsung di Aplikasi (In-App Updater)**: Cek dan pasang pembaruan langsung lewat tombol **`Cek Update` / `Check Update`** di Panel Kontrol (terhubung ke GitHub Releases, siap untuk Windows & macOS).
 
 ---
 
